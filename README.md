@@ -134,6 +134,7 @@ B.Tech — Electronics and Communication Engineering
 
 | Certification | Issuer | Credential |
 |---|---|---|
+| Professional Data Engineer Certification | Google Cloud | [Verify ↗](https://www.credly.com/badges/067866f5-152b-4e62-8adb-6be5080654f6/public_url) |
 | Associate Data Practitioner Certification | Google Cloud | [Verify ↗](https://www.credly.com/badges/e246386f-ca9a-44be-8c44-2ec09656da06/public_url) |
 | OpenAI Foundational Knowledge | OpenAI | [Verify ↗](https://oaipartnernetwork.credential.net/0039a3a0-c326-487c-a5f5-9c5d33628eba) |
 | OpenAI Technical Practitioner | OpenAI | [Verify ↗](https://oaipartnernetwork.credential.net/acd8da3d-2104-4b70-aba7-e5f14cb9210d) |
